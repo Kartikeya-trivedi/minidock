@@ -1,0 +1,12 @@
+# Build output
+/bin/
+
+# Downloaded root filesystems / image tarballs
+*.tar
+*.tar.gz
+*.tgz
+
+# Editor / OS noise
+.DS_Store
+.idea/
+.vscode/

@@ -1,0 +1,21 @@
+# Example Minifile — minidock's tiny take on a Dockerfile.
+#
+# Build it (after importing a base image named alpine:latest — see README):
+#   minidock build -t hello:latest examples
+# Then run it:
+#   sudo ./bin/minidock run hello:latest
+
+# Start from an existing image. Its layers and default config are inherited.
+FROM alpine:latest
+
+# Copy a file from the build context (the examples/ directory) into the image.
+COPY hello.sh /hello.sh
+
+# Set a default environment variable...
+ENV GREETING=hello-from-minidock
+
+# ...and the default command to run.
+CMD /bin/sh /hello.sh
+
+# NOTE: There is deliberately no RUN here — implementing RUN is one of your
+# learning TODOs (see docs/06-build-and-registry.md and TODO.md, Phase 6).

@@ -1,0 +1,9 @@
+# Normalize line endings: store text as LF in the repo.
+* text=auto
+
+# Shell scripts must stay LF so they run in WSL2 / Linux even if checked out on Windows.
+*.sh text eol=lf
+
+# Go tooling expects LF.
+*.go text eol=lf
+go.mod text eol=lf
